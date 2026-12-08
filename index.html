@@ -121,6 +121,15 @@ h2{font-family:var(--display); font-weight:400; font-size:1.8rem; margin:2.5rem 
 .hint{color:var(--muted); font-size:.95rem; margin:.3rem 0 0}
 .pv{position:relative; aspect-ratio:16/9; max-width:30rem; background:#000; border-radius:10px; overflow:hidden; margin:.75rem 0}
 .pv iframe{position:absolute; inset:0; width:100%; height:100%}
+.editor{display:grid; grid-template-columns:minmax(0,1fr); gap:1rem}
+.ed-side .pv{max-width:none; margin:0 0 .5rem}
+.ed-side .row{display:flex; flex-wrap:wrap; gap:.5rem; align-items:center}
+.scene-info{font-weight:600; font-variant-numeric:tabular-nums}
+@media (max-width:51.99rem){ .editor.editing .ed-side{order:-1} }   /* phone: preview on top while editing */
+@media (min-width:52rem){
+  .editor.has-pv{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr); gap:1.5rem; align-items:start}
+  .editor.has-pv .ed-side{position:sticky; top:1rem}
+}
 .status{font-weight:600; min-height:1.5em; margin:.5rem 0 0}
 .status.bad{color:var(--velvet)} .status.ok{color:var(--ok)}
 .dirty{display:none; background:var(--bulb); color:#2B1216; border-radius:12px; padding:.75rem 1rem; margin:1rem 0; font-weight:600}
@@ -176,7 +185,7 @@ html.cinema-on, html.cinema-on body{overflow:hidden}
         <a class="btn ghost" href="#cards">Print the cards</a>
       </div>
       <p class="hint" id="deckInfo"></p>
-      <p class="hint">Version 4 · 10 Nov 2026</p>
+      <p class="hint">Version 5 · 8 Dec 2026</p>
     </div>
     <h2>How to play</h2>
     <ol class="rules">
@@ -217,7 +226,7 @@ html.cinema-on, html.cinema-on body{overflow:hidden}
 
   <section id="manage" class="view">
     <h2>Manage deck</h2>
-    <p class="hint">This page shows the answers, so keep it away from the players. Version 4 · 10 Nov 2026.</p>
+    <p class="hint">This page shows the answers, so keep it away from the players. Version 5 · 8 Dec 2026.</p>
 
     <div class="dirty" id="dirtyBar">
       <span id="dirtyText">You have changes that aren’t on the site yet.</span>
@@ -229,6 +238,8 @@ html.cinema-on, html.cinema-on body{overflow:hidden}
 
     <div class="panel" id="addPanel">
       <h3 id="formTitle">Add a clip</h3>
+      <div class="editor" id="editor">
+      <div class="ed-form">
       <div class="grid">
         <div class="field wide">
           <label for="fLink">YouTube link</label>
@@ -237,13 +248,11 @@ html.cinema-on, html.cinema-on body{overflow:hidden}
         </div>
       </div>
       <p class="status" id="addStatus"></p>
-      <div class="pv" id="pvWrap" hidden><div id="pv"></div></div>
       <div class="grid">
         <div class="field"><label for="fStart">Start (seconds)</label><input id="fStart" type="number" min="0" value="0"></div>
         <div class="field"><label for="fLen">Length (seconds)</label><input id="fLen" type="number" min="5" value="40"></div>
-        <div class="field" style="align-self:end"><button class="btn ghost" id="setStartBtn" type="button">Start from here</button></div>
       </div>
-      <p class="hint">To pick the start, play the preview, pause where the scene should begin, and click <strong>Start from here</strong>.</p>
+      <p class="hint">To pick the start, play the preview, pause where the scene should begin, and click <strong>Start from here</strong>. Changing start or length replays the scene.</p>
       <div class="grid" style="margin-top:.75rem">
         <div class="field wide"><label for="fTitle">Movie or show title</label><input id="fTitle" type="text"></div>
         <div class="field"><label for="fYear">Year</label><input id="fYear" type="number" min="1900" max="2100"></div>
@@ -254,6 +263,16 @@ html.cinema-on, html.cinema-on body{overflow:hidden}
       <div class="row" style="margin-top:.75rem">
         <button class="btn" id="addBtn">Add card</button>
         <button class="btn ghost" id="cancelEditBtn" hidden>Cancel</button>
+      </div>
+      </div>
+      <div class="ed-side" id="pvSide" hidden>
+        <div class="pv" id="pvWrap"><div id="pv"></div></div>
+        <div class="row">
+          <button class="btn" id="playSceneBtn" type="button">▶ Play scene</button>
+          <button class="btn ghost" id="setStartBtn" type="button">Start from here</button>
+          <span class="scene-info" id="sceneInfo"></span>
+        </div>
+      </div>
       </div>
     </div>
 
@@ -501,7 +520,7 @@ function play(fromStart){
   startWatchdog();
 }
 function startScene(fromStart){ enterCinema(true); play(fromStart); }   // always called from a tap, so full screen is allowed
-function stop(){ clearTimeout(tapTimer); clearTimeout(autoTimer); clearInterval(watchdog); if (player && player.pauseVideo) player.pauseVideo(); }
+function stop(){ clearTimeout(tapTimer); clearTimeout(autoTimer); clearInterval(watchdog); if (player && player.pauseVideo) player.pauseVideo(); if (pv && pv.pauseVideo) pv.pauseVideo(); }
 
 $("#idle").onclick = () => {
   if (!current || !player) return;
@@ -640,19 +659,38 @@ async function onLink(){
   }
 }
 ["fTitle","fYear"].forEach(id => $("#" + id).addEventListener("input", () => autoFilled[id] = false));
-function showPreview(id, start){
-  $("#pvWrap").hidden = false;
-  if (!ytReady) return;
-  if (!pv) pv = new YT.Player("pv", {videoId:id, playerVars:{start, playsinline:1, rel:0}});
+/* Preview beside the form. While editing, the scene plays at once and stops at start + length. */
+const mmss = t => Math.floor(t/60) + ":" + String(Math.floor(t%60)).padStart(2,"0");
+const scene = () => { const st = Math.max(0, +$("#fStart").value || 0); return {st, end: st + Math.max(5, +$("#fLen").value || 40)}; };
+let pvTick = null, pvPrev = 0;
+function sceneInfo(){ const {st, end} = scene(); $("#sceneInfo").textContent = `Scene ${mmss(st)}–${mmss(end)}`; }
+function showPreview(id, start, auto){
+  $("#pvSide").hidden = false; $("#editor").classList.add("has-pv"); sceneInfo();
+  if (!ytReady){ $("#sceneInfo").textContent = "YouTube hasn’t loaded on this page."; return; }
+  if (!pv) pv = new YT.Player("pv", {videoId:id, playerVars:{start, playsinline:1, rel:0, autoplay: auto ? 1 : 0},
+    events:{onReady: e => { if (auto) e.target.playVideo(); }}});
+  else if (auto && pv.loadVideoById) pv.loadVideoById({videoId:id, startSeconds:start});
   else if (pv.cueVideoById) pv.cueVideoById({videoId:id, startSeconds:start});
+  pvPrev = start; clearInterval(pvTick);
+  pvTick = setInterval(() => {                  // stop at the scene's end; a jump past it (scrubbing) doesn't count
+    if (!pv || !pv.getCurrentTime || $("#pvSide").hidden) return;
+    const t = pv.getCurrentTime(), {end} = scene();
+    if (pv.getPlayerState() === YT.PlayerState.PLAYING && pvPrev < end && t >= end && t - pvPrev < 2) pv.pauseVideo();
+    pvPrev = t;
+  }, 250);
 }
-$("#setStartBtn").onclick = () => { if (pv && pv.getCurrentTime) $("#fStart").value = Math.floor(pv.getCurrentTime()); };
+function playFrom(t){ if (!pv || !pv.seekTo) return; pvPrev = t; pv.seekTo(t, true); pv.playVideo(); }
+$("#playSceneBtn").onclick = () => playFrom(scene().st);
+$("#setStartBtn").onclick = () => { if (pv && pv.getCurrentTime){ $("#fStart").value = Math.floor(pv.getCurrentTime()); sceneInfo(); } };
+let sceneTimer;
+$("#fStart").addEventListener("input", () => { sceneInfo(); clearTimeout(sceneTimer); sceneTimer = setTimeout(() => playFrom(scene().st), 600); });
+$("#fLen").addEventListener("input", () => { sceneInfo(); clearTimeout(sceneTimer); sceneTimer = setTimeout(() => { const {st, end} = scene(); playFrom(Math.max(st, end - 4)); }, 600); });  // hear the new ending
 function resetForm(){
   editingId = null; autoFilled = {};
   ["fLink","fTitle","fYear","fChars"].forEach(id => $("#" + id).value = "");
   $("#fStart").value = 0; $("#fLen").value = 40; $("#fKind").value = "movie";
   $("#formTitle").textContent = "Add a clip"; $("#addBtn").textContent = "Add card"; $("#cancelEditBtn").hidden = true;
-  $("#pvWrap").hidden = true; if (pv && pv.stopVideo) pv.stopVideo();
+  $("#pvSide").hidden = true; $("#editor").classList.remove("has-pv", "editing"); clearInterval(pvTick); if (pv && pv.stopVideo) pv.stopVideo();
 }
 function startEdit(m){
   resetForm(); editingId = m.id;
@@ -660,7 +698,7 @@ function startEdit(m){
   $("#fTitle").value = m.title; $("#fYear").value = m.year; $("#fKind").value = m.kind; $("#fChars").value = m.chars;
   $("#fStart").value = m.start || 0; $("#fLen").value = m.len || 40;
   $("#formTitle").textContent = "Edit card " + m.id; $("#addBtn").textContent = "Save changes"; $("#cancelEditBtn").hidden = false;
-  $("#addStatus").textContent = ""; showPreview(m.yt, m.start || 0);
+  $("#addStatus").textContent = ""; $("#editor").classList.add("editing"); showPreview(m.yt, m.start || 0, true);
   $("#addPanel").scrollIntoView({behavior:"smooth"});
 }
 $("#cancelEditBtn").onclick = () => { resetForm(); $("#addStatus").textContent = ""; };
