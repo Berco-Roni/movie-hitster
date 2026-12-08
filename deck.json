@@ -86,7 +86,7 @@
    "kind": "movie",
    "title": "Star Wars: The Force Awakens",
    "year": 2015,
-   "chars": "Han Solo, Chewbacca, Rey, Finn",
+   "chars": "Rey, Finn",
    "yt": "6s2SYbSFGMs",
    "start": 2,
    "len": 40
@@ -98,7 +98,7 @@
    "year": 1996,
    "chars": "President Whitmore",
    "yt": "9t1IK_9apWs",
-   "start": 2,
+   "start": 35,
    "len": 40
   },
   {
@@ -108,8 +108,8 @@
    "year": 2014,
    "chars": "Tyrion Lannister",
    "yt": "uvX4k_3Cmvs",
-   "start": 2,
-   "len": 40
+   "start": 75,
+   "len": 60
   },
   {
    "id": "014",
@@ -118,7 +118,7 @@
    "year": 2020,
    "chars": "Ted Lasso, Rupert Mannion",
    "yt": "3S16b-x5mRA",
-   "start": 2,
+   "start": 168,
    "len": 40
   },
   {
@@ -128,7 +128,7 @@
    "year": 2024,
    "chars": "Deadpool, Wolverine",
    "yt": "3uwrL9unVek",
-   "start": 2,
+   "start": 47,
    "len": 40
   },
   {
