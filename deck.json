@@ -92,16 +92,6 @@
    "len": 40
   },
   {
-   "id": "012",
-   "kind": "movie",
-   "title": "Independence Day",
-   "year": 1996,
-   "chars": "President Whitmore",
-   "yt": "9t1IK_9apWs",
-   "start": 35,
-   "len": 40
-  },
-  {
    "id": "013",
    "kind": "tv",
    "title": "Game of Thrones",
@@ -158,16 +148,6 @@
    "year": 2013,
    "chars": "Katniss Everdeen, Cinna",
    "yt": "LBKjVzYQBwI",
-   "start": 2,
-   "len": 40
-  },
-  {
-   "id": "019",
-   "kind": "movie",
-   "title": "Indiana Jones and the Last Crusade",
-   "year": 1989,
-   "chars": "Indiana Jones, Henry Jones",
-   "yt": "VA7J0KkanzM",
    "start": 2,
    "len": 40
   },
