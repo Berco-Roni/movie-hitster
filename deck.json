@@ -1,5 +1,5 @@
 {
- "nextId": 342,
+ "nextId": 343,
  "cards": [
   {
    "id": "001",
@@ -188,7 +188,7 @@
    "year": 2010,
    "chars": "Rapunzel, Flynn Rider",
    "yt": "0UU2dKt1L08",
-   "start": 2,
+   "start": 14,
    "len": 40
   },
   {
@@ -276,7 +276,7 @@
    "kind": "tv",
    "title": "Seinfeld",
    "year": 1995,
-   "chars": "Jerry, Elaine",
+   "chars": "Jerry",
    "yt": "RqlQYBcsq54",
    "start": 2,
    "len": 40
@@ -288,26 +288,6 @@
    "year": 1999,
    "chars": "Ross, Rachel, Chandler",
    "yt": "njgfomF51fg",
-   "start": 2,
-   "len": 40
-  },
-  {
-   "id": "036",
-   "kind": "tv",
-   "title": "Black Mirror",
-   "year": 2016,
-   "chars": "Lacie Pound",
-   "yt": "3hhJ2kac6Xc",
-   "start": 2,
-   "len": 40
-  },
-  {
-   "id": "037",
-   "kind": "movie",
-   "title": "Harry Potter and the Order of the Phoenix",
-   "year": 2007,
-   "chars": "Dumbledore, Voldemort",
-   "yt": "SBWkAHAjXWo",
    "start": 2,
    "len": 40
   },
@@ -326,7 +306,7 @@
    "kind": "tv",
    "title": "Hannah Montana",
    "year": 2006,
-   "chars": "Miley Stewart, Lilly Truscott",
+   "chars": "Lilly Truscott",
    "yt": "6kxP1xy8QWI",
    "start": 2,
    "len": 40
@@ -334,11 +314,11 @@
   {
    "id": "040",
    "kind": "movie",
-   "title": "Shrek",
-   "year": 2001,
+   "title": "Shrek 2",
+   "year": 2004,
    "chars": "Shrek, Donkey",
-   "yt": "yxoCN7TkmEo",
-   "start": 2,
+   "yt": "dp60BdD-ZmM",
+   "start": 5,
    "len": 40
   },
   {
@@ -368,7 +348,7 @@
    "year": 1999,
    "chars": "Buzz Lightyear, Zurg",
    "yt": "wRxY7KzkoGg",
-   "start": 2,
+   "start": 82,
    "len": 40
   },
   {
@@ -376,7 +356,7 @@
    "kind": "tv",
    "title": "Community",
    "year": 2010,
-   "chars": "Jeff Winger, Annie Edison",
+   "chars": "Jeff Winger",
    "yt": "XcOG5iZpV-k",
    "start": 2,
    "len": 40
@@ -408,17 +388,7 @@
    "year": 2013,
    "chars": "Jordan Belfort",
    "yt": "Ee8UQhRPeeg",
-   "start": 2,
-   "len": 40
-  },
-  {
-   "id": "048",
-   "kind": "movie",
-   "title": "Little Miss Sunshine",
-   "year": 2006,
-   "chars": "Olive Hoover",
-   "yt": "ECfvSmDe_-0",
-   "start": 2,
+   "start": 61,
    "len": 40
   },
   {
@@ -432,23 +402,13 @@
    "len": 40
   },
   {
-   "id": "050",
-   "kind": "movie",
-   "title": "The Sound of Music",
-   "year": 1965,
-   "chars": "Maria",
-   "yt": "pLm07s8fnzM",
-   "start": 2,
-   "len": 40
-  },
-  {
    "id": "051",
    "kind": "movie",
    "title": "Zoolander",
    "year": 2001,
    "chars": "Derek Zoolander",
    "yt": "NQ-8IuUkJJc",
-   "start": 2,
+   "start": 71,
    "len": 40
   },
   {
@@ -456,9 +416,9 @@
    "kind": "movie",
    "title": "Spider-Man: No Way Home",
    "year": 2021,
-   "chars": "Peter Parker",
+   "chars": "Peter Parker, MJ",
    "yt": "PQY9YbQhYc0",
-   "start": 2,
+   "start": 36,
    "len": 40
   },
   {
@@ -472,16 +432,6 @@
    "len": 40
   },
   {
-   "id": "056",
-   "kind": "tv",
-   "title": "The Bear",
-   "year": 2022,
-   "chars": "Carmy, Richie, Sydney",
-   "yt": "K8yHuQVZrXU",
-   "start": 2,
-   "len": 40
-  },
-  {
    "id": "057",
    "kind": "movie",
    "title": "The Princess Bride",
@@ -489,7 +439,7 @@
    "chars": "Inigo Montoya, Count Rugen",
    "yt": "I73sP93-0xA",
    "start": 2,
-   "len": 40
+   "len": 36
   },
   {
    "id": "058",
@@ -522,23 +472,13 @@
    "len": 40
   },
   {
-   "id": "061",
-   "kind": "movie",
-   "title": "Braveheart",
-   "year": 1995,
-   "chars": "William Wallace",
-   "yt": "ZY6PK3IFVbM",
-   "start": 2,
-   "len": 40
-  },
-  {
    "id": "062",
    "kind": "movie",
    "title": "Mulan",
    "year": 1998,
    "chars": "Mulan, Shang",
    "yt": "vGfJeW_CcFY",
-   "start": 2,
+   "start": 169,
    "len": 40
   },
   {
@@ -548,16 +488,6 @@
    "year": 1990,
    "chars": "Vivian Ward",
    "yt": "HyQPUuGVXwM",
-   "start": 2,
-   "len": 40
-  },
-  {
-   "id": "064",
-   "kind": "movie",
-   "title": "13 Going on 30",
-   "year": 2004,
-   "chars": "Jenna Rink",
-   "yt": "hrQlEnUYuB4",
    "start": 2,
    "len": 40
   },
@@ -578,17 +508,7 @@
    "year": 1996,
    "chars": "Jerry Maguire, Rod Tidwell",
    "yt": "FFrag8ll85w",
-   "start": 2,
-   "len": 40
-  },
-  {
-   "id": "067",
-   "kind": "movie",
-   "title": "Coco",
-   "year": 2017,
-   "chars": "Miguel, Mamá Coco",
-   "yt": "xYUw8ESMXoc",
-   "start": 2,
+   "start": 9,
    "len": 40
   },
   {
@@ -616,7 +536,7 @@
    "kind": "movie",
    "title": "Avengers: Infinity War",
    "year": 2018,
-   "chars": "Thor, Thanos",
+   "chars": "Thor, banner",
    "yt": "h37RpdyFUFM",
    "start": 2,
    "len": 40
@@ -632,63 +552,13 @@
    "len": 40
   },
   {
-   "id": "072",
-   "kind": "movie",
-   "title": "Parasite",
-   "year": 2019,
-   "chars": "Ki-jung (“Jessica”)",
-   "yt": "SQ2yblOD-EQ",
-   "start": 2,
-   "len": 40
-  },
-  {
-   "id": "073",
-   "kind": "movie",
-   "title": "Encanto",
-   "year": 2021,
-   "chars": "the Madrigal family, Bruno",
-   "yt": "QmIlNInNPzQ",
-   "start": 2,
-   "len": 40
-  },
-  {
    "id": "074",
    "kind": "tv",
    "title": "The X-Files",
    "year": 1993,
    "chars": "Fox Mulder, Dana Scully",
    "yt": "KomquOrtcCc",
-   "start": 2,
-   "len": 40
-  },
-  {
-   "id": "075",
-   "kind": "movie",
-   "title": "Pirates of the Caribbean: Dead Man’s Chest",
-   "year": 2006,
-   "chars": "Jack Sparrow, Davy Jones",
-   "yt": "ZDw2cCTpzHQ",
-   "start": 2,
-   "len": 40
-  },
-  {
-   "id": "076",
-   "kind": "movie",
-   "title": "2001: A Space Odyssey",
-   "year": 1968,
-   "chars": "Dave Bowman, HAL 9000",
-   "yt": "V0bUd6KrQGg",
-   "start": 2,
-   "len": 40
-  },
-  {
-   "id": "077",
-   "kind": "movie",
-   "title": "Shrek 2",
-   "year": 2004,
-   "chars": "Shrek, Puss in Boots, Donkey",
-   "yt": "vaJ2yQC_ktY",
-   "start": 2,
+   "start": 45,
    "len": 40
   },
   {
@@ -712,16 +582,6 @@
    "len": 40
   },
   {
-   "id": "080",
-   "kind": "tv",
-   "title": "The Witcher",
-   "year": 2019,
-   "chars": "Jaskier, Geralt",
-   "yt": "PoQJM8SO6V0",
-   "start": 2,
-   "len": 40
-  },
-  {
    "id": "081",
    "kind": "movie",
    "title": "Star Wars",
@@ -732,33 +592,13 @@
    "len": 40
   },
   {
-   "id": "082",
-   "kind": "movie",
-   "title": "Stand by Me",
-   "year": 1986,
-   "chars": "Gordie, Chris, Teddy, Vern",
-   "yt": "gozRrRCtj6E",
-   "start": 2,
-   "len": 40
-  },
-  {
-   "id": "083",
-   "kind": "movie",
-   "title": "Matilda",
-   "year": 1996,
-   "chars": "Matilda, Miss Trunchbull, Bruce",
-   "yt": "EOQeU_6vbeg",
-   "start": 2,
-   "len": 40
-  },
-  {
    "id": "084",
    "kind": "movie",
    "title": "John Wick",
    "year": 2014,
    "chars": "John Wick",
    "yt": "tM47HMT8GGE",
-   "start": 2,
+   "start": 116,
    "len": 40
   },
   {
@@ -772,26 +612,6 @@
    "len": 40
   },
   {
-   "id": "086",
-   "kind": "movie",
-   "title": "The Avengers",
-   "year": 2012,
-   "chars": "Hulk, Loki",
-   "yt": "31ZjnrHR8EA",
-   "start": 2,
-   "len": 40
-  },
-  {
-   "id": "087",
-   "kind": "tv",
-   "title": "Parks and Recreation",
-   "year": 2011,
-   "chars": "Tom Haverford, Donna Meagle",
-   "yt": "gSjM5B3QNlw",
-   "start": 2,
-   "len": 40
-  },
-  {
    "id": "088",
    "kind": "tv",
    "title": "Stranger Things",
@@ -799,7 +619,7 @@
    "chars": "Max Mayfield",
    "yt": "bV0RAcuG2Ao",
    "start": 2,
-   "len": 40
+   "len": 30
   },
   {
    "id": "089",
@@ -842,42 +662,12 @@
    "len": 40
   },
   {
-   "id": "093",
-   "kind": "movie",
-   "title": "Dumb and Dumber",
-   "year": 1994,
-   "chars": "Lloyd Christmas, Mary",
-   "yt": "-9IgLueodZA",
-   "start": 2,
-   "len": 40
-  },
-  {
    "id": "094",
    "kind": "movie",
    "title": "Edward Scissorhands",
    "year": 1990,
    "chars": "Edward, Kim",
    "yt": "-Yxx97v5IC8",
-   "start": 2,
-   "len": 40
-  },
-  {
-   "id": "095",
-   "kind": "movie",
-   "title": "Aliens",
-   "year": 1986,
-   "chars": "Ripley",
-   "yt": "Dunj62GVafg",
-   "start": 2,
-   "len": 40
-  },
-  {
-   "id": "096",
-   "kind": "movie",
-   "title": "Ferris Bueller’s Day Off",
-   "year": 1986,
-   "chars": "Ferris Bueller",
-   "yt": "7VhlSmPNsDA",
    "start": 2,
    "len": 40
   },
@@ -908,46 +698,6 @@
    "year": 2003,
    "chars": "The Bride, O-Ren Ishii",
    "yt": "EajaioMj-NA",
-   "start": 2,
-   "len": 40
-  },
-  {
-   "id": "100",
-   "kind": "movie",
-   "title": "The Notebook",
-   "year": 2004,
-   "chars": "Noah, Allie",
-   "yt": "XszIigIa2Bg",
-   "start": 2,
-   "len": 40
-  },
-  {
-   "id": "101",
-   "kind": "tv",
-   "title": "Euphoria",
-   "year": 2022,
-   "chars": "Lexi Howard, Cassie Howard",
-   "yt": "5hLiIFBUVAM",
-   "start": 2,
-   "len": 40
-  },
-  {
-   "id": "102",
-   "kind": "tv",
-   "title": "The Fresh Prince of Bel-Air",
-   "year": 1994,
-   "chars": "Will, Uncle Phil",
-   "yt": "EZGXCDJATDs",
-   "start": 2,
-   "len": 40
-  },
-  {
-   "id": "103",
-   "kind": "movie",
-   "title": "Star Wars: Episode I – The Phantom Menace",
-   "year": 1999,
-   "chars": "Darth Maul, Qui-Gon Jinn, Obi-Wan Kenobi",
-   "yt": "DYFIHUJTjMU",
    "start": 2,
    "len": 40
   },
@@ -1188,16 +938,6 @@
    "year": 2006,
    "chars": "Robin Scherbatsky, Barney Stinson",
    "yt": "uUfGppk-3t4",
-   "start": 2,
-   "len": 40
-  },
-  {
-   "id": "130",
-   "kind": "movie",
-   "title": "Bohemian Rhapsody",
-   "year": 2018,
-   "chars": "Freddie Mercury",
-   "yt": "E4JydRGplgs",
    "start": 2,
    "len": 40
   },
@@ -2722,16 +2462,6 @@
    "len": 40
   },
   {
-   "id": "290",
-   "kind": "tv",
-   "title": "The Office",
-   "year": 2009,
-   "chars": "Dwight Schrute, Michael Scott",
-   "yt": "gO8N3L_aERg",
-   "start": 2,
-   "len": 40
-  },
-  {
    "id": "291",
    "kind": "tv",
    "title": "New Girl",
@@ -2742,52 +2472,12 @@
    "len": 40
   },
   {
-   "id": "292",
-   "kind": "movie",
-   "title": "Anchorman: The Legend of Ron Burgundy",
-   "year": 2004,
-   "chars": "Ron Burgundy, Brick Tamland",
-   "yt": "Wu7xiJ_HD6c",
-   "start": 2,
-   "len": 40
-  },
-  {
-   "id": "293",
-   "kind": "tv",
-   "title": "Breaking Bad",
-   "year": 2012,
-   "chars": "Walter White, Declan",
-   "yt": "MPYlxeG-8_w",
-   "start": 2,
-   "len": 40
-  },
-  {
-   "id": "294",
-   "kind": "movie",
-   "title": "Blade Runner",
-   "year": 1982,
-   "chars": "Roy Batty, Rick Deckard",
-   "yt": "HU7Ga7qTLDU",
-   "start": 2,
-   "len": 40
-  },
-  {
    "id": "295",
    "kind": "movie",
    "title": "The Mask",
    "year": 1994,
    "chars": "Stanley Ipkiss (The Mask)",
    "yt": "yFycQEWduEQ",
-   "start": 2,
-   "len": 40
-  },
-  {
-   "id": "296",
-   "kind": "movie",
-   "title": "Cast Away",
-   "year": 2000,
-   "chars": "Chuck Noland, Wilson",
-   "yt": "LHtgKIFoQfE",
    "start": 2,
    "len": 40
   },
@@ -2812,76 +2502,6 @@
    "len": 40
   },
   {
-   "id": "299",
-   "kind": "movie",
-   "title": "Jumanji",
-   "year": 1995,
-   "chars": "Alan Parrish, Judy, Peter",
-   "yt": "RWwhA2v9UFQ",
-   "start": 2,
-   "len": 40
-  },
-  {
-   "id": "300",
-   "kind": "movie",
-   "title": "Beetlejuice",
-   "year": 1988,
-   "chars": "Lydia Deetz, Delia Deetz",
-   "yt": "bNQd5uJSFwQ",
-   "start": 2,
-   "len": 40
-  },
-  {
-   "id": "301",
-   "kind": "movie",
-   "title": "Monsters vs. Aliens",
-   "year": 2009,
-   "chars": "Ginormica, B.O.B",
-   "yt": "BTJ-smMan7Y",
-   "start": 0,
-   "len": 40
-  },
-  {
-   "id": "310",
-   "kind": "movie",
-   "title": "Bonnie and Clyde",
-   "year": 1967,
-   "chars": "Bonnie Parker, Clyde Barrow, C.W. Moss",
-   "yt": "IL-_pNnEuk8",
-   "start": 2,
-   "len": 40
-  },
-  {
-   "id": "304",
-   "kind": "tv",
-   "title": "Batman",
-   "year": 1966,
-   "chars": "Batman, Robin, King Tut",
-   "yt": "Q61w921wWvM",
-   "start": 2,
-   "len": 40
-  },
-  {
-   "id": "311",
-   "kind": "tv",
-   "title": "Scooby-Doo, Where Are You!",
-   "year": 1969,
-   "chars": "Scooby-Doo, Shaggy, Fred, Daphne, Velma",
-   "yt": "K_UQXY9wbbU",
-   "start": 2,
-   "len": 40
-  },
-  {
-   "id": "306",
-   "kind": "movie",
-   "title": "Mad Max 2",
-   "year": 1981,
-   "chars": "Max Rockatansky, Humungus, Wez, Feral Kid",
-   "yt": "j_UtDuZaeZo",
-   "start": 2,
-   "len": 40
-  },
-  {
    "id": "302",
    "kind": "tv",
    "title": "The Simpsons",
@@ -2889,26 +2509,6 @@
    "chars": "Homer, Marge, Bart, Lisa, Santa's Little Helper",
    "yt": "DBTfMiOvyj8",
    "start": 2,
-   "len": 40
-  },
-  {
-   "id": "309",
-   "kind": "movie",
-   "title": "Rocky IV",
-   "year": 1985,
-   "chars": "Rocky Balboa, Ivan Drago",
-   "yt": "JsbdwzDYCoU",
-   "start": 2,
-   "len": 40
-  },
-  {
-   "id": "303",
-   "kind": "tv",
-   "title": "Krovim Krovim",
-   "year": 1984,
-   "chars": "Hana, Ilan, Tiki, Yoram, Liora",
-   "yt": "Op07gmcsKIU",
-   "start": 90,
    "len": 40
   },
   {
@@ -2952,26 +2552,6 @@
    "len": 40
   },
   {
-   "id": "330",
-   "kind": "movie",
-   "title": "Two Kuni Lemel",
-   "year": 1966,
-   "chars": "Kuni Lemel, Max",
-   "yt": "DTnO5oHirvM",
-   "start": 2,
-   "len": 40
-  },
-  {
-   "id": "322",
-   "kind": "movie",
-   "title": "HaShoter Azulai",
-   "year": 1971,
-   "chars": "Azulai",
-   "yt": "vgJD8X16ZxE",
-   "start": 2,
-   "len": 40
-  },
-  {
    "id": "323",
    "kind": "movie",
    "title": "Kazablan",
@@ -2994,7 +2574,7 @@
   {
    "id": "317",
    "kind": "movie",
-   "title": "Hagiga B'Snooker",
+   "title": "חגיגה בסנוקר",
    "year": 1975,
    "chars": "Azriel, Salvador",
    "yt": "gSdoR-wt5es",
@@ -3008,16 +2588,6 @@
    "year": 1976,
    "chars": "Sergio Constanza, Victor Hasson",
    "yt": "pQwYf4O4RII",
-   "start": 2,
-   "len": 40
-  },
-  {
-   "id": "334",
-   "kind": "movie",
-   "title": "HaLahaka",
-   "year": 1978,
-   "chars": "",
-   "yt": "83QKiCtI6_Q",
    "start": 2,
    "len": 40
   },
@@ -3042,42 +2612,12 @@
    "len": 40
   },
   {
-   "id": "335",
-   "kind": "movie",
-   "title": "HaKayitz Shel Aviya",
-   "year": 1988,
-   "chars": "Aviya, Henya",
-   "yt": "yJsRuloeKcE",
-   "start": 2,
-   "len": 40
-  },
-  {
-   "id": "327",
-   "kind": "movie",
-   "title": "Shuru",
-   "year": 1990,
-   "chars": "Asher",
-   "yt": "JA11-52HHy0",
-   "start": 2,
-   "len": 40
-  },
-  {
    "id": "315",
    "kind": "movie",
    "title": "Mivtza Savta",
    "year": 1999,
    "chars": "Idan, Benny, Alon",
    "yt": "MORsR7cqMuM",
-   "start": 2,
-   "len": 40
-  },
-  {
-   "id": "333",
-   "kind": "movie",
-   "title": "The Band's Visit",
-   "year": 2007,
-   "chars": "Tewfiq, Dina, Haled",
-   "yt": "OtuSma55Z6g",
    "start": 2,
    "len": 40
   },
@@ -3102,56 +2642,6 @@
    "len": 40
   },
   {
-   "id": "314",
-   "kind": "tv",
-   "title": "Nikui Rosh",
-   "year": 1974,
-   "chars": "Tzvi Shissel, Talia Shapira",
-   "yt": "Ylmc6IMNmVk",
-   "start": 120,
-   "len": 40
-  },
-  {
-   "id": "316",
-   "kind": "tv",
-   "title": "BaBayit Shel Fistuk",
-   "year": 1981,
-   "chars": "Fistuk, Rega",
-   "yt": "HAAM_CErXo0",
-   "start": 90,
-   "len": 40
-  },
-  {
-   "id": "336",
-   "kind": "tv",
-   "title": "Zehu Ze!",
-   "year": 1985,
-   "chars": "Gidi Gov, Moni Moshonov, Sheike Levi",
-   "yt": "S2ME2t0W8cY",
-   "start": 120,
-   "len": 40
-  },
-  {
-   "id": "324",
-   "kind": "tv",
-   "title": "HaHamishia HaKamerit",
-   "year": 1993,
-   "chars": "Rami Heuberger, Keren Mor, Shai Avivi, Dov Navon, Menashe Noy",
-   "yt": "MSEm4F3vyvE",
-   "start": 2,
-   "len": 40
-  },
-  {
-   "id": "313",
-   "kind": "tv",
-   "title": "Florentin",
-   "year": 1997,
-   "chars": "Iggy, Tomer, Shira",
-   "yt": "e35XZE1vOgc",
-   "start": 90,
-   "len": 40
-  },
-  {
    "id": "320",
    "kind": "tv",
    "title": "Shemesh",
@@ -3162,16 +2652,6 @@
    "len": 40
   },
   {
-   "id": "318",
-   "kind": "tv",
-   "title": "BeTipul",
-   "year": 2005,
-   "chars": "Reuven Dagan, Yadin",
-   "yt": "dYQxgOPY2t0",
-   "start": 2,
-   "len": 40
-  },
-  {
    "id": "332",
    "kind": "tv",
    "title": "HaBorer",
@@ -3179,16 +2659,6 @@
    "chars": "",
    "yt": "jQtGfv7_whA",
    "start": 120,
-   "len": 40
-  },
-  {
-   "id": "338",
-   "kind": "tv",
-   "title": "Avoda Aravit",
-   "year": 2007,
-   "chars": "Amjad, Meital",
-   "yt": "RAwhZDWoo0s",
-   "start": 90,
    "len": 40
   },
   {
@@ -3232,13 +2702,13 @@
    "len": 40
   },
   {
-   "id": "329",
+   "id": "342",
    "kind": "tv",
-   "title": "Kupa Rashit",
-   "year": 2018,
-   "chars": "",
-   "yt": "lSsuaVB5ybs",
-   "start": 90,
+   "title": "Sweet Victory Performance 🎤 Band Geeks",
+   "year": 2001,
+   "chars": "spongebob, squidward",
+   "yt": "k9iYm9PEAHg",
+   "start": 28,
    "len": 40
   }
  ]
